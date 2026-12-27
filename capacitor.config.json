@@ -1,0 +1,9 @@
+{
+  "appId": "com.kopatel.game",
+  "appName": "Копатель",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#101820"
+  }
+}
